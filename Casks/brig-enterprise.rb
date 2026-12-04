@@ -4,21 +4,21 @@ cask "brig-enterprise" do
 
   on_macos do
     on_arm do
-      sha256 "96100772350f00812342c627830ac01e87bff2abf4d18126995119fd5fcf72f5"
+      sha256 "8ac32b8707e0ab0fd4b2b78eced08b6aaf308c3fc98c4fa51a3ebd6ac371169f"
       url "https://github.com/brig-sh/brig/releases/download/v#{version}/brig-enterprise-#{version}-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "ef81cc3a9216d43b71273730d1dd6e3588c531803a50709ced331db480714a85"
+      sha256 "b3514e4577974d008584229e6d5685e9826deb62c008c77a80fc99d33973c350"
       url "https://github.com/brig-sh/brig/releases/download/v#{version}/brig-enterprise-#{version}-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "fa55bcc863342a7c76a362ea3469df820934d3ae92e66358f09a88babc06b4c7"
+      sha256 "3d0f60b7a3305d472c33034f1017da4459785500d822ef6c239361f99b52f469"
       url "https://github.com/brig-sh/brig/releases/download/v#{version}/brig-enterprise-#{version}-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "a171cbcd56c3dac8f174298fca8d5afd29230e4d36ab7fc5c6fa6eff9c8501b8"
+      sha256 "3f45ab9b0d921a5be1782cc4d33d474c9fd8c6ec0806b669a26629e617b15436"
       url "https://github.com/brig-sh/brig/releases/download/v#{version}/brig-enterprise-#{version}-linux-amd64.tar.gz"
     end
   end
