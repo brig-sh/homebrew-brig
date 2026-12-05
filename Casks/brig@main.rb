@@ -6,26 +6,26 @@
 # release, it moves without notice, and it is not what
 # `brew install --cask brig` gives you.
 cask "brig@main" do
-  version "0.7.1-0.20261205115532-b2f8f74f0de3"
+  version "0.7.1-0.20261205122721-7862b7465d4e"
 
   on_macos do
     on_arm do
-      sha256 "158e411ebc7576495780b4ce631d33e818791dfd8e3d43464211edf2c01bcc30"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261205115532-b2f8f74f0de3/brig-0.7.1-0.20261205115532-b2f8f74f0de3-darwin-arm64.tar.gz"
+      sha256 "fbae7723e690f163741038588ab35b0d8aa000b0050503925c1a808278f89674"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261205122721-7862b7465d4e/brig-0.7.1-0.20261205122721-7862b7465d4e-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "b54e0e7641547cca8002f9c1a20b55e63b923dbdde6c37239a2eb20d73685a3d"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261205115532-b2f8f74f0de3/brig-0.7.1-0.20261205115532-b2f8f74f0de3-darwin-amd64.tar.gz"
+      sha256 "e2d53e4aaadb7c928c0cad8b32dba3b6c232adbb2a8d7d81c6bdc5137b644243"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261205122721-7862b7465d4e/brig-0.7.1-0.20261205122721-7862b7465d4e-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "7d879266fef19897ecf62680c219053b43140c07edc798208fd1cff525285a48"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261205115532-b2f8f74f0de3/brig-0.7.1-0.20261205115532-b2f8f74f0de3-linux-arm64.tar.gz"
+      sha256 "b0cbeff2a3378e006e8943d160d64d14333ffa60fc13bc25a32491c865242b18"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261205122721-7862b7465d4e/brig-0.7.1-0.20261205122721-7862b7465d4e-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "605941123653486d8ac610a1ffa3a887267971d7aa1c2923de5f6dbc1fe10282"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261205115532-b2f8f74f0de3/brig-0.7.1-0.20261205115532-b2f8f74f0de3-linux-amd64.tar.gz"
+      sha256 "517f16f763b5886492b3d1aa6db4f213a784008f160db1f1656fb27f36fd9207"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261205122721-7862b7465d4e/brig-0.7.1-0.20261205122721-7862b7465d4e-linux-amd64.tar.gz"
     end
   end
 
