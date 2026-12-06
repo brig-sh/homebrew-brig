@@ -6,26 +6,26 @@
 # release, it moves without notice, and it is not what
 # `brew install --cask brig-enterprise` gives you.
 cask "brig-enterprise@main" do
-  version "0.7.1-0.20261206191014-b76e20ba74c3"
+  version "0.7.1-0.20261206203240-27edde8b17ba"
 
   on_macos do
     on_arm do
-      sha256 "bfee3213afe2f66ef2d9c616c82c10ce6517d6e3139c49a491b0aaa8735581e4"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261206191014-b76e20ba74c3/brig-enterprise-0.7.1-0.20261206191014-b76e20ba74c3-darwin-arm64.tar.gz"
+      sha256 "494a92e343c6e91fd2d7be61d90220ae81c49578266c8eeefb092392a306f376"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261206203240-27edde8b17ba/brig-enterprise-0.7.1-0.20261206203240-27edde8b17ba-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "9b2ea4c760bbc90cd82ed0ea47233411a0825686287e6189629b9237dba907c0"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261206191014-b76e20ba74c3/brig-enterprise-0.7.1-0.20261206191014-b76e20ba74c3-darwin-amd64.tar.gz"
+      sha256 "0076ca828433a509bbed09c86a616d1a9a893444abc35aa2fdf1ff4b986e8a22"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261206203240-27edde8b17ba/brig-enterprise-0.7.1-0.20261206203240-27edde8b17ba-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "86474290e0b5401cf30da3940b740479a5dae149c733e767c698722b53cc4c05"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261206191014-b76e20ba74c3/brig-enterprise-0.7.1-0.20261206191014-b76e20ba74c3-linux-arm64.tar.gz"
+      sha256 "67bbefa78a71a44fd85e1049d9d516bf183ca1e114ff2dbc6d2e26bb733bfb03"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261206203240-27edde8b17ba/brig-enterprise-0.7.1-0.20261206203240-27edde8b17ba-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "1e3e822a8f3133f05a6cdc42e4404b8f4980a2be4c63661efdb1d4bbd32cceab"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261206191014-b76e20ba74c3/brig-enterprise-0.7.1-0.20261206191014-b76e20ba74c3-linux-amd64.tar.gz"
+      sha256 "af64b456cde4d071b480a85b0158acbc995d508d2bc68df779dffa746cff3448"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.1-0.20261206203240-27edde8b17ba/brig-enterprise-0.7.1-0.20261206203240-27edde8b17ba-linux-amd64.tar.gz"
     end
   end
 
