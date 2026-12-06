@@ -6,8 +6,8 @@
 # release, it moves without notice, and it is not what
 # `brew install --cask hull` gives you.
 cask "hull@main" do
-  version "0.2.0-main.20261203110429.f77b759"
-  sha256 "7b289ab6f8da5b69946be39f26ad2cfce0ed3187a80a4bafd762b0726e3b7538"
+  version "0.3.0-main.20261206135412.d9c8c66"
+  sha256 "226c924106c87f8c09ae3df5d112929a8baa27cfac8a1eae4357a99d65d075eb"
 
   url "https://github.com/brig-sh/hull/releases/download/channel-main-#{version}/hull-#{version}-arm64.tar.gz"
   name "hull (main)"
