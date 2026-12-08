@@ -30,20 +30,20 @@ cask "brig-enterprise" do
   livecheck do
     skip "Auto-generated on release."
   end
-  conflicts_with cask: [
-      "brig",
-      "brig-enterprise@experimental",
-      "brig-enterprise@main",
-      "brig@experimental",
-      "brig@main",
-    ]
 
-  depends_on cask: [
-      "brig-sh/brig/hull",
-    ],
-    formula: [
-      "cosign",
-    ]
+  conflicts_with cask: [
+    "brig",
+    "brig-enterprise@experimental",
+    "brig-enterprise@main",
+    "brig@experimental",
+    "brig@main",
+  ]
+  depends_on cask:    [
+               "brig-sh/brig/hull",
+             ],
+             formula: [
+               "cosign",
+             ]
 
   binary "brig"
   binary "brigd"
