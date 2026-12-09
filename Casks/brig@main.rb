@@ -6,26 +6,26 @@
 # release, it moves without notice, and it is not what
 # `brew install --cask brig` gives you.
 cask "brig@main" do
-  version "0.7.4-0.20261209171607-d8ee7825dc4b"
+  version "0.7.4"
 
   on_macos do
     on_arm do
-      sha256 "a0c6cc0c78396cfcd173dc2d3bc959159f8c1989aed7aed3859031545b6b8300"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.4-0.20261209171607-d8ee7825dc4b/brig-0.7.4-0.20261209171607-d8ee7825dc4b-darwin-arm64.tar.gz"
+      sha256 "f4de4dd1d34b9b2ed805e414f942dfafabf48b3b92010b336f39db40c4dd87e1"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.4/brig-0.7.4-darwin-arm64.tar.gz"
     end
     on_intel do
-      sha256 "116008458cbf631b7a7394273935636940b50c3fb32f2be1966141f50b8ace14"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.4-0.20261209171607-d8ee7825dc4b/brig-0.7.4-0.20261209171607-d8ee7825dc4b-darwin-amd64.tar.gz"
+      sha256 "4a6f1d60653a9cc3178dcf065cff2a1f8fbed47227f0cfd64ba569c671d62dca"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.4/brig-0.7.4-darwin-amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b364a5a4812799f054e43821b974e022af7fc1c921969758252760f4901fc5a0"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.4-0.20261209171607-d8ee7825dc4b/brig-0.7.4-0.20261209171607-d8ee7825dc4b-linux-arm64.tar.gz"
+      sha256 "aacb99a4d3ccadc5af2ff2d6c72094b40d0aca2ee1587e1d4fc13f86918619d6"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.4/brig-0.7.4-linux-arm64.tar.gz"
     end
     on_intel do
-      sha256 "2d98abdb526dfc35a12e4fedb27e0be09f4eff1a56ad06d46b41436344f965aa"
-      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.4-0.20261209171607-d8ee7825dc4b/brig-0.7.4-0.20261209171607-d8ee7825dc4b-linux-amd64.tar.gz"
+      sha256 "3eb461df48528988271dc587e9f0f20c5783fdf1e872b0ce38c8d9f359f0231f"
+      url "https://github.com/brig-sh/brig/releases/download/channel-main-0.7.4/brig-0.7.4-linux-amd64.tar.gz"
     end
   end
 
