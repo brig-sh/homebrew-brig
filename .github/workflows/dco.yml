@@ -69,9 +69,12 @@ jobs:
 
             # The trailer on its own line, carrying a name and an address,
             # which is what `git commit -s` writes. A bare "Signed-off-by: me"
-            # certifies nobody.
-            if git log -1 --format=%B "$sha" \
-               | grep -qiE '^[[:space:]]*Signed-off-by:[[:space:]]*[^<]+<[^>]+>[[:space:]]*$'; then
+            # certifies nobody. The message is read first and grep reads it
+            # from a here-string: in a pipe, grep -q can exit at its first
+            # match and end git log with SIGPIPE, which pipefail turns into
+            # a missing trailer (shellcheck SC2337).
+            body=$(git log -1 --format=%B "$sha")
+            if grep -qiE '^[[:space:]]*Signed-off-by:[[:space:]]*[^<]+<[^>]+>[[:space:]]*$' <<< "$body"; then
               echo "- \`${short}\` ${subject}" >> "$GITHUB_STEP_SUMMARY"
               continue
             fi
